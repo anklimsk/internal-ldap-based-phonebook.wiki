@@ -1,4 +1,4 @@
-## Installation
+## Installation phonebook
 
 1. Install phonebook using composer:
   `composer create-project anklimsk/internal-ldap-based-phonebook /path/to/phonebook`.
